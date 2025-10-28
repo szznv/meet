@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+PRODID:-//Microsoft Corporation//Outlook 16.0 MIMEDIR//EN
+VERSION:2.0
+METHOD:PUBLISH
+X-MS-OLK-FORCEINSPECTOROPEN:TRUE
+BEGIN:VTIMEZONE
+TZID:Russian Standard Time
+BEGIN:STANDARD
+DTSTART:16010101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+CLASS:PUBLIC
+CREATED:20251028T123607Z
+DESCRIPTION:Приглашение от \nООО «ЦЕ-ТЕХ» & Andgel (
+	Shanghai) Co.\, Ltd.\nЗал №8\, Павильон №2\, Стенд С5
+	125\nПромокод: ZeTech\n
+DTEND;TZID="Russian Standard Time":20251128T160000
+DTSTAMP:20251028T123607Z
+DTSTART;TZID="Russian Standard Time":20251125T100000
+LAST-MODIFIED:20251028T123607Z
+LOCATION:МВЦ "Крокус Экспо\, Павильон № 2
+PRIORITY:5
+SEQUENCE:0
+SUMMARY;LANGUAGE=en-us:Pharmtech & Ingredients 2025
+TRANSP:OPAQUE
+UID:040000008200E00074C5B7101A82E008000000005D24E9740648DC01000000000000000
+	010000000C4610BEB8E248041AD78C5A845BFAA63
+X-ALT-DESC;FMTTYPE=text/html:<div style="font-family: Aptos\, Aptos_Embedde
+	dFont\, Aptos_MSFontService\, Calibri\, Helvetica\, sans-serif\; font-size
+	: 12pt\; color: rgb(0\, 0\, 0)\;">Приглашение от&nbsp\;</div>
+	<div style="text-align: left\; text-indent: 0px\; font-family: Aptos\, Apt
+	os_EmbeddedFont\, Aptos_MSFontService\, Calibri\, Helvetica\, sans-serif\;
+	 font-size: 12pt\; color: rgb(0\, 0\, 0)\;"><b>ООО «ЦЕ-ТЕХ» &amp
+	\; Andgel (Shanghai) Co.\, Ltd.</b></div><div style="font-family: Aptos\, 
+	Aptos_EmbeddedFont\, Aptos_MSFontService\, Calibri\, Helvetica\, sans-seri
+	f\; font-size: 12pt\; color: rgb(0\, 0\, 0)\;">Зал №8\, Павиль
+	он №2\, Стенд С5125<br>Промокод: ZeTech</div>
+X-MICROSOFT-CDO-BUSYSTATUS:BUSY
+X-MICROSOFT-CDO-IMPORTANCE:1
+BEGIN:VALARM
+TRIGGER:-PT1440M
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR
